@@ -3,6 +3,12 @@
 이 프로젝트는 Claude Code에서 직접 실행하는 블로그 콘텐츠 자동화 도구입니다.
 사용자가 "이 키워드로 블로그 글 만들어줘"라고 요청하면 키워드 리서치 → 초안 생성 → 이미지 생성 → 품질 검증 → 발행 어시스턴트까지 수행합니다.
 
+> **현재 저장소 상태 (2026-12-04 확인)** — 아래 설명 중 일부는 이 저장소에 아직 없습니다.
+> - `.claude/` 폴더(명령 `/setup`·`/blog-new` 등, 에이전트, 자동 품질검사 훅)가 없습니다. 슬래시 명령 대신 `scripts/`의 Node 스크립트를 직접 실행하고, 글을 쓴 뒤 `quality-check.js`·`duplicate-check.js`를 직접 실행하세요.
+> - `.env.example`, `docs/how-it-works.md`, `knowledge/tone-samples/`, `knowledge/patterns/`, `output/.gitkeep`이 없습니다. 없는 파일은 "있을 경우"로 보고 건너뜁니다.
+> - 이미지 모델은 `GEMINI_IMAGE_MODEL`로 바꿀 수 있습니다(기본 `gemini-3-pro-image-preview`, `scripts/generate-images.js`).
+> - `knowledge/`의 회사 데이터와 `output/`은 `.gitignore`로 제외됩니다(템플릿 파일과 `knowledge/README.md`만 저장소에 둡니다).
+
 > ⚠️ **이 시스템은 1개 블로그를 직접 운영하는 경우에 최적화되어 있습니다.**
 > 멀티 카테고리 운영, 저품질 복구, 발행 스케줄링, 외주팀 워크플로우 등은 상위 솔루션이 필요합니다.
 

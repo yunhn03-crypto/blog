@@ -1,0 +1,15 @@
+# 비밀값
+.env
+.env.*
+!.env.example
+
+# 생성 결과물
+output/*
+!output/.gitkeep
+
+# 회사 데이터 (템플릿과 안내만 저장소에 둔다)
+knowledge/*
+!knowledge/README.md
+!knowledge/*.template.*
+
+node_modules/
